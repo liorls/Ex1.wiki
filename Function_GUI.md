@@ -1,7 +1,7 @@
 This class is an implementation of functions interface.
 It implements all the functions of a collection (size, isEmpty, contains, Iterator, both toArray functions, add, remove, containsAll,addAll,removeAll,retainAll,clear)
 
-# In this class we warned against Exception by throws (in the title of the function) and try,catch (inside the function).
+% In this class we warned against Exception by throws (in the title of the function) and try,catch (inside the function).
 
 The functions:
 
