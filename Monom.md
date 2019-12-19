@@ -8,3 +8,4 @@ The functions:
 * Add, Multiply- 2 monoms (only if they have the same power).
 * toString- Return a string of the Monom.
 * Equals- Checks if 2 monoms is same.
+* 
